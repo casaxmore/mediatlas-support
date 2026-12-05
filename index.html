@@ -1,57 +1,49 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Support - MediAtlas</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            text-align: center;
-        }
-        .container {
-            max-width: 600px;
-            margin: 50px auto;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-        img {
-            width: 100px;
-            margin-bottom: 20px;
-        }
-        h1 {
-            color: #333;
-        }
-        p {
-            color: #555;
-            line-height: 1.5;
-        }
-        .button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            color: white;
-            background-color: #007bff;
-            text-decoration: none;
-            border-radius: 5px;
-            font-size: 16px;
-        }
-        .button:hover {
-            background-color: #0056b3;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find answers and contact support for MediAtlas, the healthcare facility finder for iPhone and iPad.">
+  <title>MediAtlas · Help and contact</title>
+  <link rel="icon" href="icono.jpg">
+  <style>
+    :root{color-scheme:light;--ink:#113044;--muted:#527083;--teal:#007c81;--border:#d9e7ea;--paper:#f6fafb}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button{font:inherit}.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:.7rem;z-index:5}.skip:focus{top:1rem}
+    header,main,footer{max-width:1160px;margin:auto;padding-left:28px;padding-right:28px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:24px;padding-bottom:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:750;line-height:1.2}.brand img{width:48px;height:48px;border-radius:12px}.brand small{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:3px}nav{display:flex;gap:20px;align-items:center;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.languages{display:flex;gap:4px;background:#e6f1f2;border-radius:25px;padding:4px}.languages button{border:0;background:transparent;padding:6px 11px;border-radius:20px;color:var(--ink);cursor:pointer}.languages button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #002c421a}
+    .hero{display:grid;grid-template-columns:1fr .8fr;gap:42px;align-items:center;padding:56px 0 64px}.eyebrow,.label{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--teal)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#20b3aa;margin-right:8px}.hero h1{font-size:clamp(42px,5.6vw,68px);line-height:1.06;letter-spacing:-.045em;margin:20px 0}.hero h1 span{display:block;color:var(--teal)}.lead{max-width:530px;font-size:18px;color:var(--muted)}.note{font-size:14px;color:var(--teal);font-weight:650;margin-top:24px}.contact{background:#063a50;color:white;border-radius:25px;padding:34px;box-shadow:0 20px 45px #143f501c}.contact .label{color:#8adfe0}.contact h2{font-size:27px;line-height:1.2;letter-spacing:-.025em}.contact p{color:#c8e3e7}.contact .email{display:block;font-weight:700;word-break:break-word}.primary{display:inline-block;margin-top:20px;padding:13px 20px;background:#70dbd3;color:#073847;border-radius:10px;font-weight:750;text-decoration:none}.contact small{display:block;color:#b6d6dc;margin-top:9px}.privacy-note{border-top:1px solid #ffffff33;margin-top:22px;padding-top:15px;font-size:13px;color:#c8e3e7}
+    .prep{background:#e8f4f3;border:1px solid #d5eae9;border-radius:22px;padding:30px}.prep h2,.faq h2{font-size:27px;letter-spacing:-.03em;margin:8px 0 20px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.step strong{display:block}.step p{margin:7px 0 0;color:var(--muted);font-size:14px}.faq{padding:75px 0;display:grid;grid-template-columns:.75fr 1.25fr;gap:45px}.faq-intro{color:var(--muted)}details{border-bottom:1px solid var(--border);padding:19px 0}summary{cursor:pointer;font-weight:700;list-style:none;padding-right:30px;position:relative}summary::-webkit-details-marker{display:none}summary:after{content:"+";position:absolute;right:4px;color:var(--teal);font-size:22px;top:-5px}details[open] summary:after{content:"−"}.answer{color:var(--muted);font-size:15px;max-width:660px}.closing{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:32px;background:white;border:1px solid var(--border);border-radius:22px}.closing h2{margin:0;font-size:23px}.closing p{margin:4px 0 0;color:var(--muted)}.closing a{color:var(--teal);font-weight:750;white-space:nowrap}footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:46px;padding-bottom:35px;font-size:13px;color:var(--muted)}:focus-visible{outline:3px solid #11a6a4;outline-offset:3px}
+    @media(max-width:720px){header{flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:8px}.hero{grid-template-columns:1fr;gap:24px;padding:32px 0 42px}.hero h1{font-size:45px}.contact{padding:27px}.steps{grid-template-columns:1fr;gap:20px}.faq{grid-template-columns:1fr;gap:10px;padding:52px 0}.closing{align-items:flex-start;flex-direction:column}header,main,footer{padding-left:20px;padding-right:20px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-    <div class="container">
-        <img src="icono.jpg" alt="App logo">
-        <h1>Support - MediAtlas</h1>
-        <p>Welcome to the MediAtlas support page. If you have any questions or issues with the app, feel free to contact us.</p>
-        <a href="mailto:casaxmore@gmail.com" class="button">Contact Support</a>
-    </div>
+<a href="#main" class="skip" data-i18n="skip">Skip to content</a>
+<header>
+  <a class="brand" href="./"><img src="icono.jpg" alt=""><span>MediAtlas<small data-i18n="brand">Help &amp; contact</small></span></a>
+  <nav aria-label="Main navigation" data-aria="nav"><a href="#faq" data-i18n="navFaq">Frequently asked questions</a><a href="#contact" data-i18n="navContact">Contact</a><div class="languages" role="group" aria-label="Language" data-aria="language"><button type="button" lang="en" data-lang="en" aria-pressed="true">EN</button><button type="button" lang="es" data-lang="es" aria-pressed="false">ES</button></div></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div><div class="eyebrow"><span class="dot"></span><span data-i18n="official">Official support · Casaxmore</span></div><h1><span data-i18n="heading">Need help with MediAtlas?</span><span data-i18n="accent">We’re here for you.</span></h1><p class="lead" data-i18n="intro">Find answers about searching, location, facility details and MediAtlas Plus, or get in touch with the developer.</p><p class="note" data-i18n="direct">A direct line to the developer.</p></div>
+    <section class="contact" id="contact"><div class="label" data-i18n="contactLabel">LET’S TALK</div><h2 data-i18n="contactTitle">A question or an idea? We’re listening.</h2><p data-i18n="contactText">Tell us what happened or share a suggestion. We’ll use your message to respond to your request.</p><a class="email" href="mailto:casaxmore@gmail.com">casaxmore@gmail.com</a><a id="email" class="primary" href="mailto:casaxmore@gmail.com?subject=MediAtlas%20Support" data-i18n="contactButton">Email support →</a><small data-i18n="emailNote">Opens your email app.</small><div class="privacy-note" data-i18n="privacy">Please avoid including medical information, passwords or payment details in your email. Email is processed by your email provider and Gmail; this page is hosted by GitHub Pages.</div></section>
+  </section>
+  <section class="prep"><span class="label" data-i18n="prepareLabel">HELP US HELP YOU</span><h2 data-i18n="prepareTitle">A few details can help.</h2><div class="steps"><div class="step"><strong data-i18n="deviceTitle">Your device</strong><p data-i18n="deviceText">iPhone or iPad model, iOS or iPadOS version, and MediAtlas version.</p></div><div class="step"><strong data-i18n="issueTitle">What happened</strong><p data-i18n="issueText">Tell us what you tried, what you expected, and what happened. A screenshot can help.</p></div><div class="step"><strong data-i18n="contextTitle">Search context</strong><p data-i18n="contextText">For search issues, include the city or the facility name if you wish. Do not send sensitive medical details.</p></div></div></section>
+  <section class="faq" id="faq"><div><span class="label" data-i18n="faqLabel">QUICK ANSWERS</span><h2 data-i18n="faqTitle">Before you write.</h2><p class="faq-intro" data-i18n="faqIntro">These answers can help you get started.</p></div><div>
+    <details><summary data-i18n="qLocation">Can I search without sharing my location?</summary><div class="answer" data-i18n="aLocation">Yes. Enter a city or address in the search field. Location access is optional and can be changed in iOS or iPadOS Settings.</div></details>
+    <details><summary data-i18n="qHours">Why are hours or public/private status missing?</summary><div class="answer" data-i18n="aHours">Information depends on the sources available for each facility. Some details may be missing or out of date. Confirm important information directly with the facility.</div></details>
+    <details><summary data-i18n="qCompare">How can I compare facilities?</summary><div class="answer" data-i18n="aCompare">After a search, open the list and choose Compare facilities. Select at least two centers to review the available details and open their individual pages.</div></details>
+    <details><summary data-i18n="qMaps">How do I get directions?</summary><div class="answer" data-i18n="aMaps">Open a facility’s page and choose directions. Your route opens in Apple Maps.</div></details>
+    <details><summary data-i18n="qPlus">How do I restore MediAtlas Plus?</summary><div class="answer" data-i18n="aPlus">Open Settings in MediAtlas, open MediAtlas Plus and choose Restore purchases. Use the same Apple Account used for the purchase. Contact us if you need help.</div></details>
+    <details><summary data-i18n="qCorrection">How do I report incorrect information?</summary><div class="answer" data-i18n="aCorrection">You can suggest a correction through the place options in Apple Maps or contact the relevant data provider. For an issue with MediAtlas itself, email us.</div></details>
+  </div></section>
+  <section class="closing"><div><h2 data-i18n="closingTitle">Still have a question?</h2><p data-i18n="closingText">Tell us what is happening and we’ll look into it.</p></div><a href="#contact" data-i18n="closingLink">Contact Casaxmore ↗</a></section>
+</main>
+<footer><span><strong>MediAtlas</strong> / Casaxmore</span><span data-i18n="footer">Support for iPhone and iPad.</span><a href="mailto:casaxmore@gmail.com">casaxmore@gmail.com</a></footer>
+<script>
+const es={skip:"Saltar al contenido",brand:"Ayuda y contacto",nav:"Navegación principal",language:"Idioma",navFaq:"Preguntas frecuentes",navContact:"Contacto",official:"Soporte oficial · Casaxmore",heading:"¿Necesitas ayuda con MediAtlas?",accent:"Estamos cerca.",intro:"Encuentra respuestas sobre búsquedas, ubicación, fichas y MediAtlas Plus, o contacta con el desarrollador.",direct:"Contacto directo con el desarrollador.",contactLabel:"HABLEMOS",contactTitle:"Una consulta, una idea. Te escuchamos.",contactText:"Cuéntanos qué ha ocurrido o envíanos una sugerencia. Usaremos tu mensaje para atender tu solicitud.",contactButton:"Escribir a soporte →",emailNote:"Se abrirá tu aplicación de correo.",privacy:"Evita incluir datos médicos, contraseñas o datos de pago en tu mensaje. Tu proveedor de correo y Gmail procesan el correo; esta página se aloja en GitHub Pages.",prepareLabel:"PARA AYUDARTE MEJOR",prepareTitle:"Algunos datos nos ayudan.",deviceTitle:"Tu dispositivo",deviceText:"Modelo de iPhone o iPad, versión de iOS o iPadOS y versión de MediAtlas.",issueTitle:"Qué ha ocurrido",issueText:"Cuéntanos qué intentabas hacer, qué esperabas y qué ha pasado. Una captura puede ayudar.",contextTitle:"Sobre la búsqueda",contextText:"Si lo deseas, indica la ciudad o el nombre del centro. No envíes información médica sensible.",faqLabel:"RESPUESTAS RÁPIDAS",faqTitle:"Antes de escribirnos.",faqIntro:"Estas respuestas pueden ayudarte a empezar.",qLocation:"¿Puedo buscar sin compartir mi ubicación?",aLocation:"Sí. Introduce una ciudad o dirección en el buscador. La ubicación es opcional y puedes cambiar el permiso en Ajustes de iOS o iPadOS.",qHours:"¿Por qué faltan el horario o la titularidad?",aHours:"La información depende de las fuentes disponibles para cada centro. Algunos datos pueden faltar o estar desactualizados. Confirma la información importante directamente con el centro.",qCompare:"¿Cómo puedo comparar centros?",aCompare:"Después de buscar, abre la lista y pulsa Comparar centros. Selecciona al menos dos centros para consultar los datos disponibles y abrir sus fichas.",qMaps:"¿Cómo llego a un centro?",aMaps:"Abre la ficha del centro y selecciona cómo llegar. La ruta se abre en Apple Maps.",qPlus:"¿Cómo restauro MediAtlas Plus?",aPlus:"Abre Ajustes en MediAtlas, entra en MediAtlas Plus y pulsa Restaurar compras. Utiliza la misma cuenta de Apple con la que hiciste la compra. Si necesitas ayuda, escríbenos.",qCorrection:"¿Cómo aviso de un dato incorrecto?",aCorrection:"Puedes proponer una corrección desde las opciones del lugar en Apple Maps o contactar con el proveedor de datos correspondiente. Si se trata de un problema de MediAtlas, escríbenos.",closingTitle:"¿Tu duda sigue sin respuesta?",closingText:"Cuéntanos qué ocurre y lo revisamos contigo.",closingLink:"Contactar con Casaxmore ↗",footer:"Soporte para iPhone y iPad."};
+const defaults={};document.querySelectorAll("[data-i18n]").forEach(e=>defaults[e.dataset.i18n]=e.textContent);defaults.nav="Main navigation";defaults.language="Language";
+function setLanguage(lang){const copy=lang==="es"?es:defaults;document.documentElement.lang=lang;document.title=lang==="es"?"MediAtlas · Ayuda y contacto":"MediAtlas · Help and contact";document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=copy[e.dataset.i18n]);document.querySelectorAll("[data-aria]").forEach(e=>e.setAttribute("aria-label",copy[e.dataset.aria]));document.querySelectorAll("[data-lang]").forEach(e=>e.setAttribute("aria-pressed",String(e.dataset.lang===lang)));const subject=lang==="es"?"MediAtlas — Soporte":"MediAtlas — Support";document.getElementById("email").href="mailto:casaxmore@gmail.com?subject="+encodeURIComponent(subject);try{localStorage.setItem("mediatlas-support-language",lang)}catch(e){}}
+let lang="en";try{lang=localStorage.getItem("mediatlas-support-language")||(navigator.language.toLowerCase().startsWith("es")?"es":"en")}catch(e){}setLanguage(lang==="es"?"es":"en");document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+</script>
 </body>
 </html>
